@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mari Jewels</title><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}img{max-width:100%;display:block}
+.hero{position:relative;min-height:92vh;display:flex;flex-direction:column;justify-content:space-between}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;position:relative;z-index:3}
+.hc{position:relative;z-index:2;padding:0 5vw 9vh;max-width:680px}
+.btn{display:inline-block;padding:15px 30px;text-decoration:none;letter-spacing:.08em;font-size:14px;text-transform:uppercase;cursor:pointer;transition:.25s}
+section{padding:80px 5vw;max-width:1240px;margin:0 auto}section h2{margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:26px}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;cursor:zoom-in;transition:.4s}.card:hover img{transform:scale(1.02)}
+.card{overflow:hidden}figcaption{padding:16px 4px 6px}figcaption h3{font-size:20px;margin-bottom:10px}
+.enq{font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.cta{text-align:center;max-width:none;padding:90px 5vw}.cta p{max-width:520px;margin:0 auto 30px;line-height:1.7}
+footer{text-align:center;padding:30px 5vw;font-size:13px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:9;padding:20px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-height:92vh;object-fit:contain}
+@media(max-width:700px){.hero{min-height:86vh}.hc{padding-bottom:7vh}}body{background:#f6f0e6;color:#3b2f25;font-family:Jost,system-ui,sans-serif;font-weight:300;font-size:17px}
+.hero{background:linear-gradient(90deg,#f6f0e6 0%,rgba(246,240,230,.92) 38%,rgba(246,240,230,0) 70%),url(images/design-4.jpg) 80% 25%/cover}
+.brand{font-family:'Cormorant Garamond',serif;font-size:28px;font-style:italic;color:#8a6b34}
+.eyebrow{color:#a8874a;letter-spacing:.3em;font-size:12px;text-transform:uppercase;margin-bottom:18px;font-weight:400}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;color:#3b2f25}h1{font-size:clamp(40px,6vw,74px);line-height:1.05;font-style:italic}
+h2{font-size:clamp(30px,4vw,48px);font-style:italic}.sub{margin:22px 0 34px;font-size:19px;line-height:1.7;color:#6b5b4b}
+.btn{background:#b8975a;color:#fff;border-radius:2px}.btn:hover{background:#a2813f;transform:translateY(-2px)}
+.enq{color:#8a6b34;border-bottom:1px solid #b8975a}
+.card img{aspect-ratio:3/4}.card{background:#fbf7f0;padding:12px;box-shadow:0 10px 30px rgba(120,90,40,.1)}
+.cta{background:#ece2d0}footer{color:#8c7a66}
+@media(max-width:700px){.hero{background:linear-gradient(180deg,rgba(246,240,230,.35),#f6f0e6 80%),url(images/design-4.jpg) 70% top/cover}}</style></head><body>
+<header class="hero"><nav><span class="brand">Mari Jewels</span><a class="enq" id="topenq" href="#collection">View collection</a></nav>
+<div class="hc"><p class="eyebrow">Fine · Elegant · Everyday</p><h1>Quiet luxury, worn beautifully.</h1><p class="sub">Necklaces and chokers with a soft, timeless glow.</p><a class="btn" href="#collection">Explore the collection</a></div></header>
+<section id="collection"><p class="eyebrow">The collection</p><h2>Our favourite pieces</h2><div class="grid"><figure class="card"><img src="images/design-1.jpg" alt="Emerald Station Necklace" loading="lazy"><figcaption><h3>Emerald Station Necklace</h3><a class="enq" data-enq="Emerald Station Necklace" target="_blank" rel="noopener">Enquire on WhatsApp</a></figcaption></figure><figure class="card"><img src="images/design-2.jpg" alt="Layered Ruby Necklace" loading="lazy"><figcaption><h3>Layered Ruby Necklace</h3><a class="enq" data-enq="Layered Ruby Necklace" target="_blank" rel="noopener">Enquire on WhatsApp</a></figcaption></figure><figure class="card"><img src="images/design-3.jpg" alt="Pearl Choker with Pink Stones" loading="lazy"><figcaption><h3>Pearl Choker with Pink Stones</h3><a class="enq" data-enq="Pearl Choker with Pink Stones" target="_blank" rel="noopener">Enquire on WhatsApp</a></figcaption></figure><figure class="card"><img src="images/design-4.jpg" alt="Kundan Statement Necklace" loading="lazy"><figcaption><h3>Kundan Statement Necklace</h3><a class="enq" data-enq="Kundan Statement Necklace" target="_blank" rel="noopener">Enquire on WhatsApp</a></figcaption></figure><figure class="card"><img src="images/design-5.jpg" alt="Layered Pendant Set" loading="lazy"><figcaption><h3>Layered Pendant Set</h3><a class="enq" data-enq="Layered Pendant Set" target="_blank" rel="noopener">Enquire on WhatsApp</a></figcaption></figure></div></section>
+<section class="cta"><h2>Found something you love?</h2><p>Message us on WhatsApp with the design you like and we will share details and price.</p><a class="btn" data-enq="the collection" target="_blank" rel="noopener">Chat on WhatsApp</a></section>
+<footer>© Mari Jewels · Sample website by Genisis. Photos belong to Mari Jewels.</footer>
+<div id="lb"><img alt=""></div><script>
+const WA="91XXXXXXXXXX"; // replace with the shop's WhatsApp number
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('[data-enq]').forEach(b=>b.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hi, I would like to know more about: '+b.dataset.enq));
+document.querySelectorAll('.card img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+</script></body></html>
